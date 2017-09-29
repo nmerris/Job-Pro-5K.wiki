@@ -1,7 +1,7 @@
 I decided to use the standard fixed Bootstrap navbar, but I wanted to make it stand out, and to provide some useful information to the user.  I was not allowed to use Javascript for this project, so I devised a way to pass the state of the navbar from each HTML page.  I basically created a NavBarState class that holds all the information my nav bar needs to function, then passed it to my Thymeleaf fragments file as a fragment argument.
 
 Below: the fields I used in my NavBarState class
-https://res.cloudinary.com/umechan-cloud/image/upload/v1506694116/Screenshot_from_2017-09-29_10-08-00_v2gg8h.png
+![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506694116/Screenshot_from_2017-09-29_10-08-00_v2gg8h.png)
 
 Below: my Thymeleaf fragments file making use of the NavBarState object
 ![](http://res.cloudinary.com/umechan-cloud/image/upload/v1506694481/Screenshot_from_2017-09-29_10-13-34_tnebkg.png)
