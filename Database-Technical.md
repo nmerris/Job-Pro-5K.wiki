@@ -13,6 +13,6 @@ Above: 'organic' style database diagram of all tables used in this app
 * _skill-job_
 
 #### Notes
-I wrote custom helper methods as necessary in my Models, for example:
-`public String getFullName() { return nameFirst + " " + nameLast; }`
+I wrote custom helper methods as necessary in my Models, for example:  
+`public String getFullName() { return nameFirst + " " + nameLast; }`  
 returns the full name of the Person in question
