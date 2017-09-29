@@ -3,11 +3,11 @@
 Above: 'organic' style database diagram of all tables used in this app
 
 #### One to Many
-* person-job: ie one person can have many different jobs, and many different jobs can belong to one person
-* person-education_achievement
-* person-work_experience
+* _person-job_: ie one person can have many different jobs, and many different jobs can belong to one person
+* _person-education_achievement_
+* _person-work_experience_
 
 #### Many to Many
-* person-skill: ie many different people can have many different skills, and many different skills can belong to many different people
-* person-role
-* skill-job
+* _person-skill_: ie many different people can have many different skills, and many different skills can belong to many different people
+* _person-role_
+* _skill-job_
