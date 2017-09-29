@@ -3,5 +3,5 @@ Job recruiters are presented with a page of their job listings after signing in.
 Below: summary table of the job postings by recruiter John Adams
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506687470/Screenshot_from_2017-09-29_08-17-07_iwfoau.png)
 
-Below: job post confirmation showing three job seekers who have at least one matching skill 
+Below: job post confirmation showing 3 job seekers who have at least one matching skill 
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506687328/Screenshot_from_2017-09-29_08-14-15_uqve2f.png)
