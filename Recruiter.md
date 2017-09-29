@@ -1,4 +1,4 @@
-## Job recruiters are presented with a page of their job listings after signing in.  Each posting can be edited
+Job recruiters are presented with a page of their job listings after signing in.  Each posting can be edited
 
 
 Below: job post confirmation showing three job seekers who have at least one skill that matches the posting
