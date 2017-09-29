@@ -10,3 +10,6 @@ Below: my Thymeleaf fragments file making use of the NavBarState object
 
 Below: the method I wrote to help me conveniently set the nav bar state data, used in MainController
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506694940/Screenshot_from_2017-09-29_10-20-02_piaiib.png)
+
+Below: this app is mobile ready!  The tables become scrollable at small and the navbar collapses under 992px
+![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506695839/Screenshot_from_2017-09-29_10-36-04_tpti3i.png)
