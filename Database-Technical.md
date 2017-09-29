@@ -24,4 +24,5 @@ I also had Person implement Comparable, so I could conveniently sort collections
         `return getNameLast().compareToIgnoreCase(other.getNameLast());`   
     `}`   
 
-next sentence
+Below: all the fields, with validation annotations, for Person
+![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506693658/Screenshot_from_2017-09-29_10-00-08_dvsqdp.png)
