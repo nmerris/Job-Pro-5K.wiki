@@ -1,6 +1,6 @@
 ![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506689972/Screenshot_from_2017-09-29_08-58-42_eigmtt.png)
 
-As you can see from the above database diagram, the person table has one to many relationships with with job, work_experience, and education_achievement: many different jobs can belong to one person, and one person can have many different jobs.  Person also has many to many relationships with role and skill.
+Above: 'organic' style database diagram of all tables used in this app
 
 #### One to Many
 * person-job: ie one person can have many different jobs, and many different jobs can belong to one person
