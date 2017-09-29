@@ -23,3 +23,5 @@ I also had Person implement Comparable, so I could conveniently sort collections
     public int compareTo(Person other) {
         return getNameLast().compareToIgnoreCase(other.getNameLast());
     }  
+
+next sentence
