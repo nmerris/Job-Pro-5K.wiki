@@ -5,3 +5,6 @@ Below: the fields I used in my NavBarState class
 
 Below: my Thymeleaf fragments file making use of the NavBarState object
 ![](http://res.cloudinary.com/umechan-cloud/image/upload/v1506694481/Screenshot_from_2017-09-29_10-13-34_tnebkg.png)
+
+Below: the method I wrote to help me conveniently set the nav bar state data, used in MainController
+![](https://res.cloudinary.com/umechan-cloud/image/upload/v1506694940/Screenshot_from_2017-09-29_10-20-02_piaiib.png)
