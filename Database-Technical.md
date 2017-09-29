@@ -18,10 +18,10 @@ I wrote custom helper methods as necessary in my Models, for example:
 returns the full name of the Person in question
 
 I also had Person implement Comparable, so I could conveniently sort collections of Person:  
-    `// compare by last name, sort in ascending order    
-    @Override   
-    public int compareTo(Person other) {   
-        return getNameLast().compareToIgnoreCase(other.getNameLast());   
-    }`   
+    `// compare by last name, sort in ascending order`
+    `@Override`   
+    `public int compareTo(Person other) {`   
+        `return getNameLast().compareToIgnoreCase(other.getNameLast());`   
+    `}`   
 
 next sentence
