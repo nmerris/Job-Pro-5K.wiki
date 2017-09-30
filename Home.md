@@ -4,7 +4,6 @@ Job Pro 5000 is my final solo project for my Java Web Developer Boot Camp.  It i
 Recruiters and seekers can search for people, jobs, companies, and schools.. the search logic depends on if a recruiter or seeker is doing the searching.  All data is saved to a postgresql relational database.
 
 # [Experience this app live on Heroku](https://job-pro-5000.herokuapp.com/)
-_Please note that Heroku can sometimes have an exceedingly slow response time at first, so if the welcome page doesn't load on the first try, it should on the second try.  After it 'wakes up' the pages should respond well._
 
 You are welcome to sign up as a new recruiter and/or job seeker. If you don't want to create new accounts..
 * log in with my test job _seeker_ account: nate/pass
